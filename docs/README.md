@@ -20,6 +20,7 @@ There are APIs for the following languages:
 
 Tolk is distributed under the GNU Lesser General Public License version 3 (LGPLv3).
 Client libraries and headers are distributed under their own license.
+The DSR client library (`dsrControllerClient.dll`) is distributed under the MIT license, see `LICENSE-DSR.txt`.
 
 ## Design
 
@@ -91,6 +92,7 @@ The following table lists the supported screen readers in the order in which the
     SuperNova       Yes      No        No       Yes   No
     System Access   Yes      Yes       No       Yes   Yes
     ZoomText        Yes      No        Yes      Yes   Yes
+    DSR             Yes      Yes       No       Yes   Yes
     SAPI            Yes      No        Yes      Yes   Yes
 
 ### Notes
